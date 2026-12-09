@@ -79,6 +79,16 @@ ctest --test-dir build --output-on-failure
 - `tests/`: correctness vs FP64 oracle, error-bound assertions
 - `tools/`: plots; `data/`: results
 
+## Future directions / restart
+
+- **Activation:** resume when a later mixed-precision study needs this
+  accuracy or launch-tax harness. No n=32/64 optimization is chartered.
+- **Next artifact:** a scoped accuracy or launch-overhead comparison using
+  the existing FP64 oracle and cuBLASLt baseline, preserving losses and raw
+  repetitions.
+- **First gate:** CTest 2/2 and reproduction of the relevant recorded
+  baseline before any new performance claim.
+
 ## Deeper reading
 
 - `docs/RUNGS.md`: the full record: the measured claim with its stability
