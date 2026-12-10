@@ -50,7 +50,7 @@ JSON); kernel-side e5m2 times are in the sweep and track e4m3 within ~2%
 Launch-overhead exhibit (batch=1 row): the kernel's fixed cost is ~5.9 µs
 vs ~6.8 µs for cuBLASLt: the ~1 µs setup tax the tiny regime amortizes.
 
-![time vs batch](data/fp8_bench.png)
+![time vs batch](../data/fp8_bench.png)
 
 Governor-pinned idle-machine rerun: table re-filled (win zone unchanged;
 n=64 batch=1 loss deepened to 18.1x; the n=16 batch=65536 cell is bimodal
